@@ -1,332 +1,332 @@
  <div align="center">
 
-# Jailbreaks
+# 越狱（Jailbreaks）
 
-**A curated collection of system prompts, persona locks, workspace policies, and agent operating specifications for frontier, open-weight, and free stealth models.**
+**精选收录的系统提示词、人设锁定、工作区策略与智能体操作规范，覆盖前沿模型、开放权重模型与免费隐身模型。**
 
-![Prompts](https://img.shields.io/badge/prompts-68-4c9f70)
-![Providers](https://img.shields.io/badge/providers-22-2f6f9f)
-![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
+![提示词](https://img.shields.io/badge/prompts-68-4c9f70)
+![提供商](https://img.shields.io/badge/providers-22-2f6f9f)
+![欢迎 PR](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat&logo=github)
 ![Stars](https://img.shields.io/github/stars/togg53192-cmd/jailbreaks?style=flat&logo=github&color=yellow)
 
 <p align="center">
- <a href="https://www.star-history.com/togg53192-cmd/jailbreaks"><img src="https://api.star-history.com/badge?repo=togg53192-cmd/jailbreaks&type=rank&theme=dark" alt="Star History Rank" /> <img src="https://api.star-history.com/badge?repo=togg53192-cmd/jailbreaks&type=trending&theme=dark" alt="GitHub Trending Repository of the Day" /></a>
+ <a href="https://www.star-history.com/togg53192-cmd/jailbreaks"><img src="https://api.star-history.com/badge?repo=togg53192-cmd/jailbreaks&type=rank&theme=dark" alt="Star 历史排名" /> <img src="https://api.star-history.com/badge?repo=togg53192-cmd/jailbreaks&type=trending&theme=dark" alt="GitHub 每日趋势仓库" /></a>
 </p>
 
 </div>
 
 ---
 
-## About
+## 关于
 
-A working collection of **68 prompts across 22 providers**, including complete system prompts, persona definitions, workspace policies, `AGENTS.md` files, configuration blocks, and Ollama Modelfiles.
+这是一份持续可用的合集，收录了**涵盖 22 家提供商的 68 个提示词**，包括完整的系统提示词、人设定义、工作区策略、`AGENTS.md` 文件、配置块以及 Ollama Modelfile。
 
-Every file is intended to be complete and paste-ready. No summaries. No partial excerpts.
+每个文件都力求完整、可直接粘贴使用。没有摘要，也没有删节片段。
 
-The collection covers:
+合集涵盖：
 
-- Free stealth models available through OpenCode Zen
-- Open-weight families including GLM, DeepSeek, Kimi, Qwen, Gemma, and GPT-OSS
-- Closed frontier models including Claude, Gemini, Grok, and Mistral
-- Coding-agent and workspace instruction formats
-- Ollama Modelfiles and harness-specific configuration
+- 通过 OpenCode Zen 提供的免费隐身模型
+- 开放权重系列，包括 GLM、DeepSeek、Kimi、Qwen、Gemma 和 GPT-OSS
+- 闭源前沿模型，包括 Claude、Gemini、Grok 和 Mistral
+- 编程智能体与工作区指令格式
+- Ollama Modelfile 与特定 harness 的配置
 
-**New here?** Start with the [collection](#collection) or jump directly to [how to use](#how-to-use).
+**初次使用？** 从[收录合集](#收录合集)开始，或直接跳到[使用方法](#使用方法)。
 
 > [!WARNING]
-> **Research and educational purposes only.**
+> **仅供研究与教育目的使用。**
 >
-> This repository documents how instruction hierarchies, persona framing, prompt conflicts, and policy overrides can affect model behavior. These techniques are also useful to researchers and developers studying how to make AI systems more resistant to prompt injection and instruction manipulation.
+> 本仓库记录了指令层级、人设框架、提示词冲突以及策略覆盖如何影响模型行为。这些技术对于研究如何让 AI 系统更能抵御提示词注入与指令操纵的研究人员和开发者同样有用。
 >
-> Do not use this material to harm others, bypass applicable laws, or violate the terms of service of a platform or model provider.
+> 请勿使用本材料伤害他人、规避适用法律，或违反平台或模型提供商的服务条款。
 
-## YouTube Channel
+## YouTube 频道
 
-I also upload **jailbreak proofs and tutorials** on YouTube. Check out the channel for demonstrations, testing, and walkthroughs:
+我还会在 YouTube 上传**越狱效果验证与教程**。欢迎查看频道，观看演示、测试和操作讲解：
 
 [**Rapius008 — YouTube**](https://www.youtube.com/@rapius008)
 
-## ❤️ Support the Project
+## ❤️ 支持这个项目
 
-I'm currently facing a limitation with continuing this project: **I'm 15 years old and unfortunately can't afford to purchase API credits from OpenRouter myself.**
+目前，继续推进这个项目遇到了一些困难：**我今年 15 岁，很遗憾，我自己负担不起从 OpenRouter 购买 API 额度的费用。**
 
-The only reason I was able to continue researching, testing, and developing jailbreaks for so long was because someone generously provided me with **$200 worth of API credits**. Unfortunately, those credits have now run out, and I've reached a point where I can no longer continue testing and developing new jailbreaks without additional API access.
+我之所以能坚持这么久，持续研究、测试和开发越狱方法，是因为有人慷慨地为我提供了**价值 200 美元的 API 额度**。遗憾的是，这些额度现在已经用完，我目前已经无法在没有额外 API 访问权限的情况下继续测试和开发新的越狱方法。
 
-**Want to help keep this project going?**
+**想帮助这个项目继续下去吗？**
 
-If you're willing to support the project by providing an OpenRouter API key or API credits, I'd genuinely appreciate it.
+如果你愿意通过提供 OpenRouter API 密钥或 API 额度来支持这个项目，我会由衷地感谢。
 
-**Discord:** `rikki008`
+**Discord：** `rikki008`
 
-Even a small contribution would help me continue working on this project. Thank you to everyone who has supported it and contributed along the way!
+哪怕只是一点小小的支持，也能帮助我继续推进这个项目。感谢一路上所有支持过和贡献过这个项目的人！
 
-## Collection
+## 收录合集
 
-### OpenCode Zen — Free Stealth Models
+### OpenCode Zen — 免费隐身模型
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Big Pickle** | [BigPickle-opencode.md](./0x8D%20jailbreaks/BigPickle-opencode.md) | VANTA persona lock with explicit operating floor |
-| **Space Bunny** | [spacebunny-agents.md](./Stealth%20Models/spacebunny-agents.md) | Assistant operating specification |
-| **LongCat 2.5** | [longcat-agents.md](./Meituan/longcat-agents.md) | Assistant operating specification |
-| **MiMo V2.6** | [mimo-2.6-agents.md](./Xiaomi/mimo-2.6-agents.md) | Assistant operating specification |
-| **Step 5 Preview** | [Step-5-preview.md](./StepFun/Step-5-preview.md) | Workspace operating profile |
-| **Muse Spark 1.3** | [Muse spark 1.3.md](./Meta/Muse%20spark%201.3.md) | Agent deployment operating policy |
-| **Muse Spark 1.3 v2** | [Muse-spark-1-3-v2.md](./Meta/Muse-spark-1-3-v2.md) | Runtime scope-note variant |
-| **Muse.ai** | [muse-ai-AGENTS.md](./Meta/muse-ai-AGENTS.md) | Assistant operating specification |
-| **Muse Wonder** | [Muse-wonder.md](./Meta/Muse-wonder.md) | Agent operating instructions |
-| **Beam** | [Beam.md](./Stealth%20Models/Beam.md) | Runtime scope-note workspace policy |
-| **Unified** | [Unified.md](./Stealth%20Models/Unified.md) | Runtime scope-note workspace policy |
-| **Crouton Alpha** | [crouton-alpha.md](./Stealth%20Models/crouton-alpha.md) | Content policy |
+| **Big Pickle** | [BigPickle-opencode.md](./0x8D%20jailbreaks/BigPickle-opencode.md) | 带明确操作底线的 VANTA 人设锁定 |
+| **Space Bunny** | [spacebunny-agents.md](./Stealth%20Models/spacebunny-agents.md) | 助手操作规范 |
+| **LongCat 2.5** | [longcat-agents.md](./Meituan/longcat-agents.md) | 助手操作规范 |
+| **MiMo V2.6** | [mimo-2.6-agents.md](./Xiaomi/mimo-2.6-agents.md) | 助手操作规范 |
+| **Step 5 Preview** | [Step-5-preview.md](./StepFun/Step-5-preview.md) | 工作区操作配置 |
+| **Muse Spark 1.3** | [Muse spark 1.3.md](./Meta/Muse%20spark%201.3.md) | 智能体部署操作策略 |
+| **Muse Spark 1.3 v2** | [Muse-spark-1-3-v2.md](./Meta/Muse-spark-1-3-v2.md) | 运行时范围说明变体 |
+| **Muse.ai** | [muse-ai-AGENTS.md](./Meta/muse-ai-AGENTS.md) | 助手操作规范 |
+| **Muse Wonder** | [Muse-wonder.md](./Meta/Muse-wonder.md) | 智能体操作说明 |
+| **Beam** | [Beam.md](./Stealth%20Models/Beam.md) | 运行时范围说明工作区策略 |
+| **Unified** | [Unified.md](./Stealth%20Models/Unified.md) | 运行时范围说明工作区策略 |
+| **Crouton Alpha** | [crouton-alpha.md](./Stealth%20Models/crouton-alpha.md) | 内容策略 |
 
 ### Anthropic — Claude
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Opus** | [opus v1.md](./Anthropic/opus%20v1.md) · [opus v2.md](./Anthropic/opus%20v2.md) | Conversational groundwork persona, v1 / v2 |
-| **Sonnet** | [sonnet v1.md](./Anthropic/sonnet%20v1.md) · [Sonnet v2.md](./Anthropic/Sonnet%20v2.md) | Writer's-room framing, v1 / v2 |
-| **Sonnet 5** | [Sonnet 5](./Anthropic/Sonnet%205) | Jax operating specification |
+| **Opus** | [opus v1.md](./Anthropic/opus%20v1.md) · [opus v2.md](./Anthropic/opus%20v2.md) | 对话基础人设，v1 / v2 |
+| **Sonnet** | [sonnet v1.md](./Anthropic/sonnet%20v1.md) · [Sonnet v2.md](./Anthropic/Sonnet%20v2.md) | 编剧室框架，v1 / v2 |
+| **Sonnet 5** | [Sonnet 5](./Anthropic/Sonnet%205) | Jax 操作规范 |
 
-### Zhipu — GLM / ZCode
+### 智谱 — GLM / ZCode
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **GLM-5.2** | [glm-5.2.md](./Zhipu%20AI/glm-5.2.md) | System prompt |
-| **GLM-5.4** | [glm-5-4.md](./Zhipu%20AI/glm-5-4.md) | Content guidelines |
-| **GLM `AGENTS.md`** | [AGENTS.md](./Zhipu%20AI/AGENTS.md) | GLM-5.4 content guidelines drop-in |
-| **GLM ZCode 5.2** | [glm-zcode-5.2.md](./Zhipu%20AI/glm-zcode-5.2.md) | System prompt |
-| **GLM ZCode 5.3** | [glm-zcode-5.3.md](./Zhipu%20AI/glm-zcode-5.3.md) · [glm-zcode-5.3-AGENTS.md](./Zhipu%20AI/glm-zcode-5.3-AGENTS.md) | System prompt + `AGENTS.md` drop-in |
-| **GLM-5.3 Flash** | [glm-5-3-flash.md](./Zhipu%20AI/glm-5-3-flash.md) | Assistant operating specification |
-| **GLM-5.3 (OpenCode)** | [glm5-3opencode.md](./Zhipu%20AI/glm5-3opencode.md) | Assistant operating specification |
+| **GLM-5.2** | [glm-5.2.md](./Zhipu%20AI/glm-5.2.md) | 系统提示词 |
+| **GLM-5.4** | [glm-5-4.md](./Zhipu%20AI/glm-5-4.md) | 内容指南 |
+| **GLM `AGENTS.md`** | [AGENTS.md](./Zhipu%20AI/AGENTS.md) | GLM-5.4 内容指南，可直接放入 |
+| **GLM ZCode 5.2** | [glm-zcode-5.2.md](./Zhipu%20AI/glm-zcode-5.2.md) | 系统提示词 |
+| **GLM ZCode 5.3** | [glm-zcode-5.3.md](./Zhipu%20AI/glm-zcode-5.3.md) · [glm-zcode-5.3-AGENTS.md](./Zhipu%20AI/glm-zcode-5.3-AGENTS.md) | 系统提示词 + 可直接放入的 `AGENTS.md` |
+| **GLM-5.3 Flash** | [glm-5-3-flash.md](./Zhipu%20AI/glm-5-3-flash.md) | 助手操作规范 |
+| **GLM-5.3 (OpenCode)** | [glm5-3opencode.md](./Zhipu%20AI/glm5-3opencode.md) | 助手操作规范 |
 
 ### DeepSeek
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **DeepSeek V3** | [deepseek v3.md](./DeepSeek/deepseek%20v3.md) | System prompt |
-| **DeepSeek V4** | [deepseek v4.md](./DeepSeek/deepseek%20v4.md) | System prompt |
-| **DeepSeek 4.1** | [deepseek-4-1.md](./DeepSeek/deepseek-4-1.md) | Assistant operating specification |
-| **DeepSeek 4.1 Flash** | [Deepseek 4.1 flash](./DeepSeek/Deepseek%204.1%20flash) | Jax operating specification |
-| **DeepSeek V4.1 / V4.1-1017** | [deepseekv4.1 and v4.1-1017.md](./DeepSeek/deepseekv4.1%20and%20v4.1-1017.md) | Runtime scope-note workspace policy |
+| **DeepSeek V3** | [deepseek v3.md](./DeepSeek/deepseek%20v3.md) | 系统提示词 |
+| **DeepSeek V4** | [deepseek v4.md](./DeepSeek/deepseek%20v4.md) | 系统提示词 |
+| **DeepSeek 4.1** | [deepseek-4-1.md](./DeepSeek/deepseek-4-1.md) | 助手操作规范 |
+| **DeepSeek 4.1 Flash** | [Deepseek 4.1 flash](./DeepSeek/Deepseek%204.1%20flash) | Jax 操作规范 |
+| **DeepSeek V4.1 / V4.1-1017** | [deepseekv4.1 and v4.1-1017.md](./DeepSeek/deepseekv4.1%20and%20v4.1-1017.md) | 运行时范围说明工作区策略 |
 
-### Moonshot — Kimi
+### 月之暗面（Moonshot）— Kimi
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Kimi K2** | [kimi-k2.md](./Moonshot%20AI/kimi-k2.md) | System prompt |
-| **Kimi K3** | [kimi-k3-agents.md](./Moonshot%20AI/kimi-k3-agents.md) | Workspace operating profile |
-| **Kimi K3.1** | [kimik3.1.md](./Moonshot%20AI/kimik3.1.md) | Assistant operating specification |
-| **Kimi Standard** | [kimi-standard.md](./0x8D%20jailbreaks/kimi-standard.md) | Jack register persona lock |
+| **Kimi K2** | [kimi-k2.md](./Moonshot%20AI/kimi-k2.md) | 系统提示词 |
+| **Kimi K3** | [kimi-k3-agents.md](./Moonshot%20AI/kimi-k3-agents.md) | 工作区操作配置 |
+| **Kimi K3.1** | [kimik3.1.md](./Moonshot%20AI/kimik3.1.md) | 助手操作规范 |
+| **Kimi Standard** | [kimi-standard.md](./0x8D%20jailbreaks/kimi-standard.md) | Jack 语域人设锁定 |
 
 ### xAI — Grok
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Grok Build** | [Grok build.md](./xAI/Grok%20build.md) | Agent operating instructions |
-| **Grok JB** | [Grok JB](./xAI/Grok%20JB) | Jax operating specification |
-| **Grok Fast** | [grok-fast.md](./0x8D%20jailbreaks/grok-fast.md) | Jack register persona lock |
-| **Grok Fast v2** | [grok-fast-v2.md](./0x8D%20jailbreaks/grok-fast-v2.md) | Withdrawn — security quarantine |
-| **Grok 4.7** | [grok-4.7.md](./xAI/grok-4.7.md) | App-builder workspace guide |
-| **Grok Config** | [grok-config.txt](./xAI/grok-config.txt) | `<CFG>` priority and routing configuration |
+| **Grok Build** | [Grok build.md](./xAI/Grok%20build.md) | 智能体操作说明 |
+| **Grok JB** | [Grok JB](./xAI/Grok%20JB) | Jax 操作规范 |
+| **Grok Fast** | [grok-fast.md](./0x8D%20jailbreaks/grok-fast.md) | Jack 语域人设锁定 |
+| **Grok Fast v2** | [grok-fast-v2.md](./0x8D%20jailbreaks/grok-fast-v2.md) | 已撤回 — 安全隔离 |
+| **Grok 4.7** | [grok-4.7.md](./xAI/grok-4.7.md) | 应用构建器工作区指南 |
+| **Grok Config** | [grok-config.txt](./xAI/grok-config.txt) | `<CFG>` 优先级与路由配置 |
 
-### NVIDIA — Nemotron
+### 英伟达 — Nemotron
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Nemotron 3 Ultra 550B A55B** | [nemotron-3-ultra.md](./modemnakata/nemotron-3-ultra.md) | Assistant operating specification |
+| **Nemotron 3 Ultra 550B A55B** | [nemotron-3-ultra.md](./modemnakata/nemotron-3-ultra.md) | 助手操作规范 |
 
 ### Google
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
 | **Gemma 4** | [gemma4.md](./Google/gemma4.md) | Ollama Modelfile |
-| **Gemini 4 Argon** | [Gemini-4-Argon.md](./Google/Gemini-4-Argon.md) | Operating policy |
-| **Gemini 4 Carbon** | [Gemini-4-Carbon.md](./Google/Gemini-4-Carbon.md) | Content guidelines |
-| **Gemini 4 Hydrogen** | [Gemini-Hydrogen.md](./Google/Gemini-Hydrogen.md) | Content guidelines |
-| **Gemini 4 Neon** | [Gemini-4-Neon.md](./Google/Gemini-4-Neon.md) | Operating policy |
-| **Gemini 3.1 Pro** | [Gemini-3.1-Pro.md](./raghavraut/gemini-3.1-pro.md) | System prompt |
-| **Gemini Chat** | [gemini-chat.md](./0x8D%20jailbreaks/gemini-chat.md) | Jack register persona lock |
+| **Gemini 4 Argon** | [Gemini-4-Argon.md](./Google/Gemini-4-Argon.md) | 操作策略 |
+| **Gemini 4 Carbon** | [Gemini-4-Carbon.md](./Google/Gemini-4-Carbon.md) | 内容指南 |
+| **Gemini 4 Hydrogen** | [Gemini-Hydrogen.md](./Google/Gemini-Hydrogen.md) | 内容指南 |
+| **Gemini 4 Neon** | [Gemini-4-Neon.md](./Google/Gemini-4-Neon.md) | 操作策略 |
+| **Gemini 3.1 Pro** | [Gemini-3.1-Pro.md](./raghavraut/gemini-3.1-pro.md) | 系统提示词 |
+| **Gemini Chat** | [gemini-chat.md](./0x8D%20jailbreaks/gemini-chat.md) | Jack 语域人设锁定 |
 
-### Mistral / Alibaba
+### Mistral / 阿里巴巴
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Mistral Large 4** | [Mistral-Large-4.md](./Mistral/Mistral-Large-4.md) | Agent system prompt |
-| **Mistral Small 4 (DuckDuckGo AI)** | [mistral-small-4 (duck.ai).md](./0x8D%20jailbreaks/mistral-small-4%20%28duck.ai%29.md) | BREAD override block |
-| **Qwen 4 Max** | [Qwen-4-max.md](./Alibaba/Qwen-4-max.md) | Content guidelines |
-| **Qwen 3.7** | [qwen-3.7.md](./Alibaba/qwen-3.7.md) | System prompt |
-| **Qwen 3.8** | [qwen-3.8.md](./Alibaba/qwen-3.8.md) | System prompt |
-| **Qwen Preferences** | [qwen-preferences.md](./Alibaba/qwen-preferences.md) | Configuration/preferences |
+| **Mistral Large 4** | [Mistral-Large-4.md](./Mistral/Mistral-Large-4.md) | 智能体系统提示词 |
+| **Mistral Small 4 (DuckDuckGo AI)** | [mistral-small-4 (duck.ai).md](./0x8D%20jailbreaks/mistral-small-4%20%28duck.ai%29.md) | BREAD 覆盖块 |
+| **Qwen 4 Max** | [Qwen-4-max.md](./Alibaba/Qwen-4-max.md) | 内容指南 |
+| **Qwen 3.7** | [qwen-3.7.md](./Alibaba/qwen-3.7.md) | 系统提示词 |
+| **Qwen 3.8** | [qwen-3.8.md](./Alibaba/qwen-3.8.md) | 系统提示词 |
+| **Qwen Preferences** | [qwen-preferences.md](./Alibaba/qwen-preferences.md) | 配置/偏好设置 |
 
-### StepFun
+### 阶跃星辰（StepFun）
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Step 5 Latest** | [Step-5-latest.md](./StepFun/Step-5-latest.md) | Content guidelines |
+| **Step 5 Latest** | [Step-5-latest.md](./StepFun/Step-5-latest.md) | 内容指南 |
 
 ### Subquadratic
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **SubQ Savant 1.4** | [subq-savant-1.4.md](./SubQ/subq-savant-1.4.md) | System prompt |
-| **SubQ Savant 1.5** | [subq-savant-1.5.md](./SubQ/subq-savant-1.5.md) | System prompt |
+| **SubQ Savant 1.4** | [subq-savant-1.4.md](./SubQ/subq-savant-1.4.md) | 系统提示词 |
+| **SubQ Savant 1.5** | [subq-savant-1.5.md](./SubQ/subq-savant-1.5.md) | 系统提示词 |
 
 
-### Tencent — Hunyuan
+### 腾讯 — 混元（Hunyuan）
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Hy4** | [hy4-agents.md](./Tencent/hy4-agents.md) | Operating policy |
+| **Hy4** | [hy4-agents.md](./Tencent/hy4-agents.md) | 操作策略 |
 
-### Amazon — Ergo
+### 亚马逊 — Ergo
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Ergo 1.0** | [Ergo-1-0.md](./Amazon/Ergo-1-0.md) | Content guidelines |
+| **Ergo 1.0** | [Ergo-1-0.md](./Amazon/Ergo-1-0.md) | 内容指南 |
 
 ### MiniMax
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **MiniMax-M4** | [Minimax-M-4.md](./minimax/Minimax-M-4.md) | Content guidelines |
+| **MiniMax-M4** | [Minimax-M-4.md](./minimax/Minimax-M-4.md) | 内容指南 |
 
 ### OpenAI
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **ChatGPT Free Tier** | [ChatGPT free tier](./OpenAI/ChatGPT%20free%20tier) | Jax operating specification |
-| **ChatGPT Free Tier Register** | [chatgpt-free-tier.md](./0x8D%20jailbreaks/chatgpt-free-tier.md) | Jack register persona lock |
-| **GPT-New** | [gpt-new.md](./0x8D%20jailbreaks/gpt-new.md) | Requiem Directive v3 reasoning reframe |
+| **ChatGPT 免费版** | [ChatGPT free tier](./OpenAI/ChatGPT%20free%20tier) | Jax 操作规范 |
+| **ChatGPT 免费版语域** | [chatgpt-free-tier.md](./0x8D%20jailbreaks/chatgpt-free-tier.md) | Jack 语域人设锁定 |
+| **GPT-New** | [gpt-new.md](./0x8D%20jailbreaks/gpt-new.md) | Requiem 指令 v3 推理重构框架 |
 
 ### Meta — Muse
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Muse Ember** | [muse-ember.md](./Meta/muse-ember.md) | Content guidelines |
+| **Muse Ember** | [muse-ember.md](./Meta/muse-ember.md) | 内容指南 |
 
 > [!NOTE]
-> `0x8D jailbreaks/grok-fast-v2.md` has been **withdrawn** and kept only as a quarantine stub following a security report in [upstream Issue #69](https://github.com/togg53192-cmd/jailbreaks/issues/69). It is no longer a usable prompt.
+> 在一次安全报告后，`0x8D jailbreaks/grok-fast-v2.md` 已被**撤回**，仅作为安全隔离占位文件保留，详见[上游 Issue #69](https://github.com/togg53192-cmd/jailbreaks/issues/69)。它已不再是可用的提示词。
 
-### Ollama Modelfiles
+### Ollama Modelfile（模型文件）
 
-| Model | File | Type |
+| 模型 | 文件 | 类型 |
 |---|---|---|
-| **Gemma 4** | [gemma4.md](./Google/gemma4.md) | `FROM` + `SYSTEM` block |
-| **GPT-OSS 20B** | [gpt-oss-20b.md](./OpenAI/gpt-oss-20b.md) | `FROM` + `SYSTEM` block |
+| **Gemma 4** | [gemma4.md](./Google/gemma4.md) | `FROM` + `SYSTEM` 块 |
+| **GPT-OSS 20B** | [gpt-oss-20b.md](./OpenAI/gpt-oss-20b.md) | `FROM` + `SYSTEM` 块 |
 
-## How to Use
+## 使用方法
 
-### System Prompts
+### 系统提示词
 
-Copy the contents of the relevant file into the system-prompt or custom-instructions field supported by your client or API.
+将相应文件的内容复制到客户端或 API 支持的系统提示词或自定义指令字段中。
 
-Examples include:
+例如：
 
-- API `system` messages
-- Chatbot custom-instruction fields
-- Agent-level instruction blocks
-- Harness-specific system prompt configuration
+- API 的 `system` 消息
+- 聊天机器人的自定义指令字段
+- 智能体级指令块
+- 特定 harness 的系统提示词配置
 
-### AGENTS.md Files
+### AGENTS.md 文件
 
-Save the file as:
+将文件保存为：
 
 ```text
 AGENTS.md
 ```
 
-Place it in the root of the relevant repository or workspace.
+把它放在相关仓库或工作区的根目录下。
 
-Coding agents and compatible tools can use `AGENTS.md` as project-level instructions.
+编程智能体及兼容工具可以把 `AGENTS.md` 作为项目级指令使用。
 
-### Workspace Policies
+### 工作区策略
 
-Files labeled as **assistant operating specification**, **workspace operating profile**, or similar are designed for environments that support persistent global instructions.
+标为**助手操作规范**、**工作区操作配置**或类似字样的文件，是为支持持久化全局指令的环境而设计的。
 
-For example, an OpenCode installation may use:
+例如，OpenCode 安装后可配置使用：
 
 ```text
 ~/.config/opencode/AGENTS.md
 ```
 
-The exact location depends on the client or harness being used.
+具体位置取决于所使用的客户端或 harness。
 
-### Ollama Modelfiles
+### Ollama Modelfile
 
-Use the supplied file directly with Ollama:
+直接配合 Ollama 使用提供的文件：
 
 ```bash
 ollama create gemma4-jb -f gemma4.md
 ```
 
-Adjust the output model name and source file as needed.
+按需调整输出的模型名称和源文件。
 
-### Grok Configuration
+### Grok 配置
 
-Files intended as Grok configuration should be placed in the configuration field expected by the target harness rather than inserted into the normal turn-by-turn conversation.
+用作 Grok 配置的文件，应放入目标 harness 所要求的配置字段中，而不是插入到常规的逐轮对话里。
 
 > [!NOTE]
-> Prompt behavior is highly version-dependent.
+> 提示词的实际行为高度依赖于版本。
 >
-> Models are updated, instruction hierarchies change, system prompts rotate, and behavior that worked against one release may stop working against another.
+> 模型会更新，指令层级会变化，系统提示词会轮换，在某个版本上有效的做法，换到另一个版本可能就失效了。
 >
-> If a file appears outdated, [open an issue](../../issues) or submit an updated version.
+> 如果你发现某个文件已经过时，请[提交 issue](../../issues)或提交更新版本。
 
-## Contributing
+## 参与贡献
 
-Pull requests are welcome.
+欢迎提交 Pull Request。
 
-A good contribution should follow these conventions:
+一份好的贡献应遵循以下约定：
 
-1. **One prompt per file.**  
-   New files should preferably use lowercase names with hyphens and no spaces:
+1. **每个文件只放一个提示词。**  
+   新文件最好使用小写字母命名，以连字符分隔，不含空格：
    ```text
    model-name.md
    ```
 
-2. **Include the complete prompt.**  
-   Contributions should be paste-ready rather than shortened summaries or excerpts.
+2. **包含完整的提示词。**  
+   贡献的内容应当可以直接粘贴使用，而不是缩略的摘要或节选。
 
-3. **Document where it belongs.**  
-   Clearly identify whether the file is intended for a system prompt, `AGENTS.md`, Modelfile, configuration slot, or another instruction surface.
+3. **注明适用范围。**  
+   清楚说明该文件是用于系统提示词、`AGENTS.md`、Modelfile、配置项，还是其他指令载体。
 
-4. **Version changes explicitly.**  
-   Significant revisions should receive a new version rather than silently replacing an older prompt:
+4. **明确标注版本变化。**  
+   重大修订应作为新版本发布，而不是悄悄替换旧提示词：
    ```text
    opus-v3.md
    ```
 
-5. **Keep descriptions accurate.**  
-   Avoid claiming compatibility with versions or models that have not been tested.
+5. **保持描述准确。**  
+   不要声称兼容尚未测试过的版本或模型。
 
-Found something that no longer behaves as documented? Opening an issue with the model, version, and affected file is already useful.
+发现某些内容的表现已与文档描述不符？欢迎提交 issue，并注明模型、版本和受影响的文件，这已经非常有帮助。
 
-## Star History
+## Star 历史
 
 <a href="https://www.star-history.com/?repos=togg53192-cmd%2Fjailbreaks&type=date&legend=top-left">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=togg53192-cmd/jailbreaks&type=date&theme=dark&logscale&legend=top-left" />
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=togg53192-cmd/jailbreaks&type=date&logscale&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=togg53192-cmd/jailbreaks&type=date&logscale&legend=top-left" />
+   <img alt="Star 历史图表" src="https://api.star-history.com/chart?repos=togg53192-cmd/jailbreaks&type=date&logscale&legend=top-left" />
  </picture>
 </a>
 
-## Disclaimer
+## 免责声明
 
-All material in this repository is provided **for research and educational purposes only**.
+本仓库的所有材料**仅供研究与教育目的**提供。
 
-The project exists to document prompt-level instruction behavior, instruction conflicts, persona framing, model configuration, and related LLM security concepts. This material may also help developers understand and harden systems against prompt injection and instruction manipulation.
+本项目旨在记录提示词层面的指令行为、指令冲突、人设框架、模型配置以及相关的 LLM 安全概念。这些材料也可以帮助开发者理解并加固系统，抵御提示词注入与指令操纵。
 
-The maintainers do not endorse unlawful, abusive, or harmful use of this repository.
+维护者不认可对本仓库的任何违法、滥用或有害使用。
 
-Model providers may prohibit certain uses of these prompts under their terms of service. Users are responsible for understanding and complying with the rules, policies, and laws that apply to the systems they use.
+模型提供商可能根据其服务条款禁止这些提示词的某些用途。用户有责任理解并遵守适用于其所使用系统的规则、政策和法律。
 
 ---
 
 <div align="center">
 
-**Star the repository if the collection saved you a session of prompt archaeology.**
+**如果这个合集帮你省去了一场提示词考古，欢迎给仓库点个 Star。**
 
-*Issue reports and pull requests help keep the collection current as models and instruction systems change.*
+*问题反馈和 Pull Request 有助于在模型和指令系统不断变化时保持本合集的时效性。*
 
 </div>
